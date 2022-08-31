@@ -5,7 +5,9 @@ open class App: Application(){
    
    override fun onCreate() {
         super.onCreate()
+        //框架初始化
         MvvmHelper.init(this,BuildConfig.DEBUG)
+        //网络请求初始化
         NetHttpClient.init() 
         ........
    }
