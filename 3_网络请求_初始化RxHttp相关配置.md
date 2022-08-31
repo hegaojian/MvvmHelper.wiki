@@ -1,4 +1,4 @@
-本框架的网络请求是基于RxHttp封装的，使用时 建议在Application中初始化，不然会使用默认的网络请求配置
+##### 本框架的网络请求是基于RxHttp封装的，使用时 建议在Application中初始化，不然会使用默认的网络请求配置
 
 ```gradle
 open class App: Application(){
@@ -43,3 +43,11 @@ object NetHttpClient {
 }
 
 ```
+
+#### 初始化配置以后，就可以定义我们的请求返回的数据基类了，偷个懒，直接移步到这里吧， 这文档比我写的不好一百倍？
+
+1.https://github.com/liujingxing/rxhttp/wiki/%E8%BF%94%E5%9B%9E%E8%87%AA%E5%AE%9A%E4%B9%89%E5%AF%B9%E8%B1%A1
+
+2.https://github.com/liujingxing/rxhttp/wiki/%E9%AB%98%E7%BA%A7%E5%8A%9F%E8%83%BD
+
+
