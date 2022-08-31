@@ -14,7 +14,7 @@ open class App: Application(){
 ```
 
 ```gradle
-  object NetHttpClient {
+object NetHttpClient {
 
     /**
      * 网络请求初始化设置
@@ -24,19 +24,17 @@ open class App: Application(){
     }
 
     /**
-     * 请求配置自定义 有很多配置，可以看 RxHttp[https://github.com/liujingxing/rxhttp] 文档
+     * 请求配置自定义 有很多配置，可以看 RxHttp[https://github.com/liujingxing/rxhttp] 文档 ，这里我只是简单的写几个
      * @return OkHttpClient.Builder
      */
     private fun getDefaultOkHttpClient():  OkHttpClient.Builder {
         val sslParams = HttpsUtils.getSslSocketFactory()
         return OkHttpClient.Builder()
-            //使用CookieStore对象磁盘缓存,自动管理cookie 玩安卓自动登录验证
-            .cookieJar(CookieStore(File(appContext.externalCacheDir, "RxHttpCookie")))
             .connectTimeout(15, TimeUnit.SECONDS)//读取连接超时时间 15秒
-            .readTimeout(15, TimeUnit.SECONDS)
-            .writeTimeout(15, TimeUnit.SECONDS)
-            .addInterceptor(HeadInterceptor())//自定义头部参数拦截器
-            .addInterceptor(LogInterceptor())//添加Log拦截器
+            .readTimeout(15, TimeUnit.SECONDS)//读取连接超时时间 15秒
+            .writeTimeout(15, TimeUnit.SECONDS)//读取连接超时时间 15秒
+            .addInterceptor(HeadInterceptor())//自定义头部参数拦截器 ，看需求 不要可以删除
+            .addInterceptor(LogInterceptor())//添加框架中的Log拦截器 强烈建议添加
             .sslSocketFactory(sslParams.sSLSocketFactory, sslParams.trustManager) //添加信任证书
             .hostnameVerifier { hostname, session -> true } //忽略host验证
     }
