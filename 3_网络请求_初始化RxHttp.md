@@ -1,4 +1,4 @@
-本框架的网络请求是基于RxHttp封装的，使用时 需要在Application中初始化
+本框架的网络请求是基于RxHttp封装的，使用时 建议在Application中初始化，不然会使用默认的网络请求配置
 
 ```gradle
 open class App: Application(){
