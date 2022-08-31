@@ -1,1 +1,1 @@
-:chicken::chicken::chicken: 这是一个快速开发的项目壳，使用Kotlin语言开发，MVVM+Jetpack架构，封装了公共头部、界面状态管理、ViewModel、LiveData、DataBinding、头部刷新、加载更多、沉浸式、全局通知、丰富好用的拓展函数、RxHttp网络请求等等一系列工具，应付大部分项目的架构搭建
+:chicken::chicken::chicken: 这是一个本人自用的开发框架，使用Kotlin语言开发，MVVM+Jetpack架构，封装了公共头部、界面状态管理、ViewModel、LiveData、DataBinding、头部刷新、加载更多、沉浸式、全局通知、丰富好用的拓展函数、RxHttp网络请求等等一系列工具，应付大部分项目的架构搭建
